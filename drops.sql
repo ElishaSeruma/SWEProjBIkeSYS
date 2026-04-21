@@ -1,0 +1,4 @@
+DROP TABLE Rentals;
+DROP TABLE Bikes;
+DROP TABLE BikeTypes;
+DROP TABLE Customers;

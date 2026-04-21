@@ -1,0 +1,11 @@
+DROP TABLE Admins;
+
+CREATE TABLE Admins (
+    AdminID NUMERIC(5) PRIMARY KEY,
+    Forename VARCHAR2(30) NOT NULL,
+    Surname VARCHAR2(30) NOT NULL,
+    Phone VARCHAR(30) NOT NULL,
+    Email VARCHAR2(50) NOT NULL UNIQUE,
+    ID_Number VARCHAR(10) NOT NULL UNIQUE
+);
+commit
